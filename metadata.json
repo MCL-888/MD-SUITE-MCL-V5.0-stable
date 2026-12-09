@@ -1,0 +1,6 @@
+{
+  "name": "MD Suite",
+  "description": "MD SUITE MCL V5.0 — Suite operativa 100% offline de Refacciones MD con acceso por PIN/llave, modo demo, existencias, cobranza, envíos, ventas con desglose BGP/BGO, exportación PDF/PNG/Excel y gestión de cartera en Room SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MD Suite</string>
+    <string name="app_header_title">MD SUITE MCL V5.0</string>
+    <string name="app_header_subtitle">Refacciones MD · Local</string>
+    <string name="pill_local_secure">Local · Seguro</string>
+    <string name="nav_cargas">Cargas</string>
+    <string name="nav_existencias">Existencias</string>
+    <string name="nav_cobranza">Cobranza</string>
+    <string name="nav_envios">Envíos</string>
+    <string name="nav_ventas">Ventas</string>
+    <string name="nav_clientes">Clientes</string>
+    <string name="cd_app_info">Información de la aplicación</string>
+    <string name="cd_md_logo">Logotipo MD Suite</string>
+    <string name="cd_local_badge">Modo local y seguro sin internet</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="cd_pick_date">Seleccionar fecha</string>
+    <string name="cd_remove_item">Quitar elemento</string>
+    <string name="cd_increase_qty">Aumentar cantidad</string>
+    <string name="cd_decrease_qty">Disminuir cantidad</string>
+    <string name="cd_share_image">Vista previa de imagen generada</string>
+    <string name="cd_toggle_theme">Cambiar tema claro u oscuro</string>
+</resources>
